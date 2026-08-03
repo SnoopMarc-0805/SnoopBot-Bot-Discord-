@@ -8,7 +8,7 @@ load_dotenv()
 
 class MonBot(commands.Bot):
     async def setup_hook(self):
-        for extension in ['arriver', 'règlement', 'command-staff', 'command-user']:
+        for extension in ['arriver', 'règlement', 'command-staff', 'command-user', 'statistique']:
             await self.load_extension(f"cogs.{extension}")
 
 bot = MonBot(command_prefix= "!", intents=discord.Intents.all())
